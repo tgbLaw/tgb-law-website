@@ -1,0 +1,105 @@
+/* TGB Law Partnerships pages only. All rules are scoped to .partnership-page. */
+.partnership-page .partnership-hero{background:#f1f8ef;border-bottom:1px solid #e1ebdf;padding:76px 24px 72px}
+.partnership-page .partnership-hero-inner{max-width:1080px;margin:0 auto}
+.partnership-page .partnership-hero h1,.partnership-page .professional-profile-heading h1{font:500 clamp(42px,5.6vw,68px)/1.12 'Playfair Display',Georgia,serif;color:#005b2d;letter-spacing:-1.4px;margin:14px 0 20px}
+.partnership-page .partnership-hero h1 em,.partnership-page .professional-profile-heading h1 em{font-style:italic;color:#078b43}
+.partnership-page .partnership-lead{max-width:760px;font-size:17px;line-height:1.85;color:#38443a;margin:0}
+.partnership-page .directory-section,.partnership-page .biography-section,.partnership-page .professional-services-section,.partnership-page .contact-professional-section,.partnership-page .independence-note,.partnership-page .profile-independence-note{width:calc(100% - 48px);max-width:1080px;margin:0 auto}
+.partnership-page .directory-section{padding:76px 0 84px}
+.partnership-page .directory-heading{max-width:690px;margin-bottom:36px}
+.partnership-page .directory-heading h2,.partnership-page .biography-section h2,.partnership-page .professional-services-section h2,.partnership-page .contact-professional-copy h2,.partnership-page .independence-note h2{font:500 clamp(31px,4vw,46px)/1.2 'Playfair Display',Georgia,serif;color:#005b2d;letter-spacing:-.7px;margin:10px 0 12px}
+.partnership-page .directory-heading h2 em,.partnership-page .biography-section h2 em,.partnership-page .professional-services-section h2 em,.partnership-page .contact-professional-copy h2 em,.partnership-page .independence-note h2 em{color:#078b43}
+.partnership-page .directory-heading>p:last-child{color:#59665c;margin:0}
+.partnership-page .partner-card{display:grid;grid-template-columns:minmax(230px,330px) minmax(0,1fr);background:#f4faf2;border:1px solid #d4e5d4;border-radius:16px;overflow:hidden;box-shadow:0 5px 18px rgba(0,70,30,.045)}
+.partnership-page .partner-card-photo{display:block;min-height:330px;background:#eaf1e8;overflow:hidden}
+.partnership-page .partner-card-photo img{display:block;width:100%;height:100%;min-height:330px;object-fit:cover;object-position:center 28%}
+.partnership-page .partner-card-copy{align-self:center;padding:clamp(26px,5vw,54px)}
+.partnership-page .partner-card-kicker{font-size:10px;letter-spacing:1.8px;font-weight:700;color:#078b43;margin:0 0 10px}
+.partnership-page .partner-card-copy h3{font:600 clamp(25px,3vw,34px)/1.2 'Playfair Display',Georgia,serif;color:#005b2d;margin:0 0 5px}
+.partnership-page .partner-designation,.partnership-page .profile-designation{font-size:14px;font-weight:700;color:#435a48;margin:0 0 18px}
+.partnership-page .partner-card-copy>p:not(.partner-card-kicker):not(.partner-designation){color:#505b52;line-height:1.8;max-width:560px}
+.partnership-page .partner-profile-link{display:inline-flex;align-items:center;gap:20px;margin-top:12px;padding:12px 18px;border:1px solid #078b43;border-radius:28px;color:#006b35;font-size:13px;font-weight:700;transition:background .2s,color .2s}
+.partnership-page .partner-profile-link:hover{background:#078b43;color:#fff}
+.partnership-page .independence-note{background:#f7faf6;border-left:4px solid #8acb35;padding:34px 38px;margin-bottom:80px;max-width:1080px}
+.partnership-page .independence-note p:not(.section-label){font-size:13px;line-height:1.85;color:#4f5b51;margin:0 0 12px}
+.partnership-page .independence-note p:last-child{margin-bottom:0}
+.partnership-page .profile-breadcrumb{width:calc(100% - 48px);max-width:1080px;margin:24px auto 0}
+.partnership-page .profile-breadcrumb a{font-size:13px;color:#006b35;font-weight:600}
+.partnership-page .professional-profile-hero{width:calc(100% - 48px);max-width:1080px;margin:28px auto 0;display:grid;grid-template-columns:minmax(250px,370px) minmax(0,1fr);gap:clamp(32px,6vw,78px);align-items:center;padding:22px 0 68px;border-bottom:1px solid #e3ebe1}
+.partnership-page .professional-profile-photo{background:#f1f8ef;overflow:hidden;border-radius:14px;max-height:490px}
+.partnership-page .professional-profile-photo img{display:block;width:100%;height:auto;max-height:490px;object-fit:cover;object-position:center 25%}
+.partnership-page .professional-profile-heading h1{font-size:clamp(38px,4.8vw,58px);margin:12px 0}
+.partnership-page .professional-profile-heading .profile-designation{font-size:16px;margin-bottom:12px}
+.partnership-page .profile-summary{color:#59665c;max-width:430px;line-height:1.8}
+.partnership-page .biography-section{padding:70px 0 64px}
+.partnership-page .biography-copy{max-width:850px;margin-top:24px}
+.partnership-page .biography-copy p{font-size:16px;line-height:1.95;color:#4e5a50;margin:0 0 16px}
+.partnership-page .professional-services-section{padding:28px 0 76px}
+.partnership-page .services-intro{max-width:800px;color:#4e5a50;line-height:1.85;margin:14px 0 28px}
+.partnership-page .service-accordions{border-top:1px solid #d8e4d7}
+.partnership-page .professional-service{border-bottom:1px solid #d8e4d7;background:#fff}
+.partnership-page .professional-service summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:42px minmax(0,1fr) 24px;gap:15px;align-items:center;padding:22px 18px;color:#18251c;font-size:16px;font-weight:700}
+.partnership-page .professional-service summary::-webkit-details-marker{display:none}
+.partnership-page .service-index{font-size:11px;letter-spacing:1px;color:#078b43;font-weight:700}
+.partnership-page .accordion-symbol{width:20px;height:20px;position:relative}
+.partnership-page .accordion-symbol:before,.partnership-page .accordion-symbol:after{content:"";position:absolute;background:#078b43;left:3px;right:3px;top:9px;height:2px}
+.partnership-page .accordion-symbol:after{transform:rotate(90deg);transition:transform .2s}
+.partnership-page .professional-service[open] .accordion-symbol:after{transform:rotate(0)}
+.partnership-page .professional-service summary:hover{background:#f7faf6}
+.partnership-page .professional-service-content{padding:0 58px 28px 75px;max-width:940px;color:#4e5a50;font-size:14px;line-height:1.85}
+.partnership-page .professional-service-content p{margin:0 0 14px}
+.partnership-page .professional-service-content ul{padding-left:22px;margin:0 0 18px}
+.partnership-page .professional-service-content li{padding-left:4px;margin:0 0 9px}
+.partnership-page .professional-service-content strong{color:#263b2b}
+.partnership-page .contact-professional-section{display:grid;grid-template-columns:minmax(0,.9fr) minmax(350px,1.1fr);gap:clamp(32px,6vw,72px);padding:64px 0 76px;border-top:1px solid #e3ebe1;align-items:start}
+.partnership-page .contact-professional-copy>p:not(.section-label){font-size:14px;line-height:1.85;color:#4e5a50;max-width:500px}
+.partnership-page .professional-contact-details{display:grid;gap:15px;margin-top:28px}
+.partnership-page .professional-contact-details a{display:flex;flex-direction:column;align-items:flex-start;color:#005b2d;font-size:14px;font-weight:600;overflow-wrap:anywhere}
+.partnership-page .professional-contact-details a span{font-size:10px;letter-spacing:1.3px;text-transform:uppercase;color:#748176;font-weight:700;margin-bottom:3px}
+.partnership-page .partner-form-wrap{background:#f1f8ef;border:1px solid #d4e5d4;border-radius:14px;padding:clamp(22px,4vw,36px)}
+.partnership-page .partner-form-wrap h3{font:600 27px 'Playfair Display',Georgia,serif;color:#005b2d;margin:0 0 6px}
+.partnership-page .partner-form-intro{font-size:13px;color:#59665c;margin:0 0 20px}
+.partnership-page .partner-enquiry-form{display:flex;flex-direction:column;gap:8px}
+.partnership-page .partner-enquiry-form>label:not(.partner-consent){font-size:12px;font-weight:700;color:#18221b;margin-top:7px}
+.partnership-page .partner-enquiry-form label>span[aria-hidden="true"]{color:#078b43}
+.partnership-page .partner-enquiry-form input:not([type="checkbox"]),.partnership-page .partner-enquiry-form select,.partnership-page .partner-enquiry-form textarea{width:100%;border:1px solid #cbd9cb;border-radius:6px;background:#fff;padding:12px 13px;font:14px 'DM Sans',Arial,sans-serif;color:#111;outline-offset:2px}
+.partnership-page .partner-enquiry-form input:focus,.partnership-page .partner-enquiry-form select:focus,.partnership-page .partner-enquiry-form textarea:focus{outline:2px solid #078b43;border-color:#078b43}
+.partnership-page .partner-enquiry-form textarea{resize:vertical;min-height:105px}
+.partnership-page .partner-enquiry-form .optional{font-weight:400;color:#657067}
+.partnership-page .partner-form-privacy{font-size:11px;line-height:1.7;background:#fff;border-left:3px solid #8acb35;padding:12px;margin:8px 0;color:#4e5a50}
+.partnership-page .partner-consent{display:flex;align-items:flex-start;gap:10px;font-size:12px;line-height:1.6;color:#39443b;margin:8px 0}
+.partnership-page .partner-consent input{margin-top:4px;accent-color:#078b43;flex:0 0 auto}
+.partnership-page .partner-consent span span{color:#078b43}
+.partnership-page .partner-submit{border:0;cursor:pointer;align-self:flex-start;margin-top:6px}
+.partnership-page .partner-form-small{font-size:10px;color:#657067;margin:0}
+.partnership-page .partner-honeypot{position:absolute!important;left:-5000px!important;width:1px!important;height:1px!important;overflow:hidden}
+.partnership-page .profile-independence-note{padding:24px 0 50px;border-top:1px solid #e3ebe1}
+.partnership-page .profile-independence-note p:last-child{max-width:900px;color:#59665c;font-size:12px;line-height:1.8}
+.partnership-page .profile-independence-note a{color:#006b35;text-decoration:underline;font-weight:700}
+@media(max-width:800px){
+ .partnership-page .partner-card{grid-template-columns:260px minmax(0,1fr)}
+ .partnership-page .partner-card-photo,.partnership-page .partner-card-photo img{min-height:300px}
+ .partnership-page .professional-profile-hero{grid-template-columns:260px minmax(0,1fr);gap:30px}
+ .partnership-page .contact-professional-section{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+ .partnership-page .partnership-hero{padding:54px 20px}
+ .partnership-page .directory-section,.partnership-page .biography-section,.partnership-page .professional-services-section,.partnership-page .contact-professional-section,.partnership-page .independence-note,.partnership-page .profile-independence-note{width:calc(100% - 40px)}
+ .partnership-page .directory-section{padding:54px 0 60px}
+ .partnership-page .partner-card{grid-template-columns:1fr}
+ .partnership-page .partner-card-photo{height:300px;min-height:0}
+ .partnership-page .partner-card-photo img{height:300px;min-height:0;object-position:center 25%}
+ .partnership-page .partner-card-copy{padding:25px}
+ .partnership-page .independence-note{padding:25px 22px;margin-bottom:54px}
+ .partnership-page .professional-profile-hero{width:calc(100% - 40px);grid-template-columns:1fr;padding-bottom:44px;gap:24px}
+ .partnership-page .professional-profile-photo{max-width:360px;max-height:430px;margin:0 auto;width:100%}
+ .partnership-page .professional-profile-photo img{max-height:430px}
+ .partnership-page .professional-profile-heading{text-align:left}
+ .partnership-page .profile-breadcrumb{width:calc(100% - 40px)}
+ .partnership-page .biography-section{padding:52px 0}
+ .partnership-page .professional-services-section{padding:10px 0 52px}
+ .partnership-page .professional-service summary{grid-template-columns:30px minmax(0,1fr) 20px;gap:10px;padding:18px 8px;font-size:14px}
+ .partnership-page .professional-service-content{padding:0 12px 24px 48px;font-size:13px}
+ .partnership-page .contact-professional-section{padding:48px 0 54px}
+ .partnership-page .partner-form-wrap{padding:22px 18px}
+}
